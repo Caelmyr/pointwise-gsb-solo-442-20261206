@@ -1,0 +1,96 @@
+{
+  "limit": {
+    "totalSeconds": 6,
+    "peakDegreesPerSecond": 50
+  },
+  "legalPlanCount": 1,
+  "adopted": {
+    "durations": [
+      1,
+      2,
+      2,
+      1
+    ],
+    "totalSeconds": 6,
+    "peakDegreesPerSecond": 49.154933,
+    "segments": [
+      {
+        "stroke": 1,
+        "durationSeconds": 1,
+        "inputRangeDegrees": [
+          0,
+          45
+        ],
+        "plateauMotorDegreesPerSecond": 60,
+        "truePeak": {
+          "outputDegreesPerSecond": 49.154933,
+          "atAbsoluteSecond": 0.75,
+          "atStrokeSecond": 0.75,
+          "atInputDegrees": 37.5,
+          "phase": "decelerate"
+        }
+      },
+      {
+        "stroke": 2,
+        "durationSeconds": 2,
+        "inputRangeDegrees": [
+          45,
+          90
+        ],
+        "plateauMotorDegreesPerSecond": 30,
+        "truePeak": {
+          "outputDegreesPerSecond": 45.751465,
+          "atAbsoluteSecond": 2.5,
+          "atStrokeSecond": 1.5,
+          "atInputDegrees": 82.5,
+          "phase": "decelerate"
+        }
+      },
+      {
+        "stroke": 3,
+        "durationSeconds": 2,
+        "inputRangeDegrees": [
+          90,
+          135
+        ],
+        "plateauMotorDegreesPerSecond": 30,
+        "truePeak": {
+          "outputDegreesPerSecond": 45.751465,
+          "atAbsoluteSecond": 3.5,
+          "atStrokeSecond": 0.5,
+          "atInputDegrees": 97.5,
+          "phase": "plateau"
+        }
+      },
+      {
+        "stroke": 4,
+        "durationSeconds": 1,
+        "inputRangeDegrees": [
+          135,
+          180
+        ],
+        "plateauMotorDegreesPerSecond": 60,
+        "truePeak": {
+          "outputDegreesPerSecond": 49.154933,
+          "atAbsoluteSecond": 5.25,
+          "atStrokeSecond": 0.25,
+          "atInputDegrees": 142.5,
+          "phase": "plateau"
+        }
+      }
+    ]
+  },
+  "alternative": null,
+  "allLegalPlans": [
+    {
+      "durations": [
+        1,
+        2,
+        2,
+        1
+      ],
+      "totalSeconds": 6,
+      "peakDegreesPerSecond": 49.154933
+    }
+  ]
+}

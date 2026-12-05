@@ -1,0 +1,30 @@
+{
+  "schema": "yoke-phase@1",
+  "item": {
+    "gear": {
+      "fitting": "shifted",
+      "records": [
+        {
+          "input": 0,
+          "intermediate": 0,
+          "output": 0,
+          "ratio": 0.6400000000000001
+        },
+        {
+          "input": 45000,
+          "intermediate": 38660,
+          "output": 32619,
+          "ratio": 0.9080590238365496
+        },
+        {
+          "input": 90000,
+          "intermediate": 90000,
+          "output": 90000,
+          "ratio": 1.5624999999999996
+        }
+      ]
+    },
+    "scope": "fine"
+  },
+  "archive": []
+}

@@ -3,10 +3,11 @@ import {forecast,format} from './gauges.mjs';
 import {axisPlate,compare,height,width} from './plate.mjs';
 import {inspect} from './sampling.mjs';
 import {csv,load,save} from './session.mjs';
+import {mountFeed} from './feed-ui.mjs';
 const $=id=>document.getElementById(id);
 let gear=mount('matched'),scope='quarter',archive=[];
 const selected=()=>$('record').value==='live'?{gear,scope}:archive[Number($('record').value)];
-function node(tag,text=''){const e=document.createElement(tag);e.textContent=text;return e;}
+function node(tag,text='',children=[]){const e=document.createElement(tag);if(text!==null)e.textContent=text;e.append(...children);return e;}
 function write(id,text,wrong=false){$(id).textContent=text;$(id).dataset.error=wrong;}
 const next=s=>s.records.length-1;
 function render(){
@@ -55,4 +56,5 @@ file('check',async source=>{
   const verdict=compare(r.gear,$('role').value,r.scope,c.getImageData(0,0,width,height).data);write('audit',verdict,verdict.includes('disagrees'));
  }finally{bmp.close();}
 });
+mountFeed($,node,send,file);
 render();

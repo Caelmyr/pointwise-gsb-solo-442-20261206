@@ -1,0 +1,66 @@
+{
+  "schema": "yoke-feed@1",
+  "limit": {
+    "totalSeconds": 6,
+    "peakDegreesPerSecond": 50
+  },
+  "durations": [
+    1,
+    2,
+    2,
+    1
+  ],
+  "completed": [
+    {
+      "index": 0,
+      "durationSeconds": 1,
+      "startSeconds": 0,
+      "endSeconds": 1,
+      "start": {
+        "inputMdeg": 0,
+        "intermediateMdeg": 0,
+        "outputMdeg": 0,
+        "ratio": 0.6400000000000001
+      },
+      "end": {
+        "inputMdeg": 45000,
+        "intermediateMdeg": 38660,
+        "outputMdeg": 32619,
+        "ratio": 0.9080590238365496
+      },
+      "peak": {
+        "peakDegreesPerSecond": 49.15493311879102,
+        "relativeSeconds": 0.75,
+        "inputDegrees": 37.5,
+        "normalized": 0.75,
+        "phase": "decelerate"
+      }
+    },
+    {
+      "index": 1,
+      "durationSeconds": 2,
+      "startSeconds": 1,
+      "endSeconds": 3,
+      "start": {
+        "inputMdeg": 45000,
+        "intermediateMdeg": 38660,
+        "outputMdeg": 32619,
+        "ratio": 0.9080590238365496
+      },
+      "end": {
+        "inputMdeg": 90000,
+        "intermediateMdeg": 90000,
+        "outputMdeg": 90000,
+        "ratio": 1.5624999999999996
+      },
+      "peak": {
+        "peakDegreesPerSecond": 45.75146465299093,
+        "relativeSeconds": 1.5,
+        "inputDegrees": 82.5,
+        "normalized": 0.75,
+        "phase": "decelerate"
+      }
+    }
+  ],
+  "elapsedSeconds": 3
+}

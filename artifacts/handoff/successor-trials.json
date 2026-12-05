@@ -1,0 +1,213 @@
+{
+  "trials": [
+    {
+      "timebaseFactor": 1,
+      "realTotalSeconds": 6,
+      "realPeakDegreesPerSecond": 49.154933118791035,
+      "segments": [
+        {
+          "index": 0,
+          "nominalSeconds": 1,
+          "realSeconds": 1,
+          "realPeakDegreesPerSecond": 49.15493311879102,
+          "peakInputDegrees": 37.5,
+          "peakPhase": "decelerate",
+          "touchesPeakLimit": false
+        },
+        {
+          "index": 1,
+          "nominalSeconds": 2,
+          "realSeconds": 2,
+          "realPeakDegreesPerSecond": 45.75146465299093,
+          "peakInputDegrees": 82.5,
+          "peakPhase": "decelerate",
+          "touchesPeakLimit": false
+        },
+        {
+          "index": 2,
+          "nominalSeconds": 2,
+          "realSeconds": 2,
+          "realPeakDegreesPerSecond": 45.75146465299093,
+          "peakInputDegrees": 97.5,
+          "peakPhase": "plateau",
+          "touchesPeakLimit": false
+        },
+        {
+          "index": 3,
+          "nominalSeconds": 1,
+          "realSeconds": 1,
+          "realPeakDegreesPerSecond": 49.154933118791035,
+          "peakInputDegrees": 142.5,
+          "peakPhase": "plateau",
+          "touchesPeakLimit": false
+        }
+      ],
+      "touchesPeakLimit": null,
+      "passes": true
+    },
+    {
+      "timebaseFactor": 0.95,
+      "realTotalSeconds": 5.699999999999999,
+      "realPeakDegreesPerSecond": 51.7420348618853,
+      "segments": [
+        {
+          "index": 0,
+          "nominalSeconds": 1,
+          "realSeconds": 0.95,
+          "realPeakDegreesPerSecond": 51.74203486188529,
+          "peakInputDegrees": 37.5,
+          "peakPhase": "decelerate",
+          "touchesPeakLimit": true
+        },
+        {
+          "index": 1,
+          "nominalSeconds": 2,
+          "realSeconds": 1.9,
+          "realPeakDegreesPerSecond": 48.15943647683256,
+          "peakInputDegrees": 82.5,
+          "peakPhase": "decelerate",
+          "touchesPeakLimit": false
+        },
+        {
+          "index": 2,
+          "nominalSeconds": 2,
+          "realSeconds": 1.9,
+          "realPeakDegreesPerSecond": 48.15943647683256,
+          "peakInputDegrees": 97.5,
+          "peakPhase": "plateau",
+          "touchesPeakLimit": false
+        },
+        {
+          "index": 3,
+          "nominalSeconds": 1,
+          "realSeconds": 0.95,
+          "realPeakDegreesPerSecond": 51.7420348618853,
+          "peakInputDegrees": 142.5,
+          "peakPhase": "plateau",
+          "touchesPeakLimit": true
+        }
+      ],
+      "touchesPeakLimit": 0,
+      "passes": false
+    }
+  ],
+  "verdicts": [
+    {
+      "timebaseFactor": 1,
+      "status": "accepted",
+      "trial": {
+        "timebaseFactor": 1,
+        "realTotalSeconds": 6,
+        "realPeakDegreesPerSecond": 49.154933118791035,
+        "segments": [
+          {
+            "index": 0,
+            "nominalSeconds": 1,
+            "realSeconds": 1,
+            "realPeakDegreesPerSecond": 49.15493311879102,
+            "peakInputDegrees": 37.5,
+            "peakPhase": "decelerate",
+            "touchesPeakLimit": false
+          },
+          {
+            "index": 1,
+            "nominalSeconds": 2,
+            "realSeconds": 2,
+            "realPeakDegreesPerSecond": 45.75146465299093,
+            "peakInputDegrees": 82.5,
+            "peakPhase": "decelerate",
+            "touchesPeakLimit": false
+          },
+          {
+            "index": 2,
+            "nominalSeconds": 2,
+            "realSeconds": 2,
+            "realPeakDegreesPerSecond": 45.75146465299093,
+            "peakInputDegrees": 97.5,
+            "peakPhase": "plateau",
+            "touchesPeakLimit": false
+          },
+          {
+            "index": 3,
+            "nominalSeconds": 1,
+            "realSeconds": 1,
+            "realPeakDegreesPerSecond": 49.154933118791035,
+            "peakInputDegrees": 142.5,
+            "peakPhase": "plateau",
+            "touchesPeakLimit": false
+          }
+        ],
+        "touchesPeakLimit": null,
+        "passes": true
+      },
+      "reason": "Local true end-shaft peak verified."
+    },
+    {
+      "timebaseFactor": 0.95,
+      "status": "rejected",
+      "trial": {
+        "timebaseFactor": 0.95,
+        "realTotalSeconds": 5.699999999999999,
+        "realPeakDegreesPerSecond": 51.7420348618853,
+        "segments": [
+          {
+            "index": 0,
+            "nominalSeconds": 1,
+            "realSeconds": 0.95,
+            "realPeakDegreesPerSecond": 51.74203486188529,
+            "peakInputDegrees": 37.5,
+            "peakPhase": "decelerate",
+            "touchesPeakLimit": true
+          },
+          {
+            "index": 1,
+            "nominalSeconds": 2,
+            "realSeconds": 1.9,
+            "realPeakDegreesPerSecond": 48.15943647683256,
+            "peakInputDegrees": 82.5,
+            "peakPhase": "decelerate",
+            "touchesPeakLimit": false
+          },
+          {
+            "index": 2,
+            "nominalSeconds": 2,
+            "realSeconds": 1.9,
+            "realPeakDegreesPerSecond": 48.15943647683256,
+            "peakInputDegrees": 97.5,
+            "peakPhase": "plateau",
+            "touchesPeakLimit": false
+          },
+          {
+            "index": 3,
+            "nominalSeconds": 1,
+            "realSeconds": 0.95,
+            "realPeakDegreesPerSecond": 51.7420348618853,
+            "peakInputDegrees": 142.5,
+            "peakPhase": "plateau",
+            "touchesPeakLimit": true
+          }
+        ],
+        "touchesPeakLimit": 0,
+        "passes": false
+      },
+      "reason": "Stroke 1 crosses the local 50 degree per second line."
+    }
+  ],
+  "pending": [
+    {
+      "case": "no packet",
+      "status": "pending",
+      "reason": "Missing handoff packet."
+    },
+    {
+      "case": "no timebase",
+      "status": "pending",
+      "reason": "Missing real timebase calibration."
+    },
+    {
+      "case": "no original",
+      "status": "pending",
+      "reason": "Missing original shift evidence."
+    }
+  ]
+}
